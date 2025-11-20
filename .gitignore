@@ -1,0 +1,5 @@
+# Ignore common files
+__pycache__/
+.env
+node_modules/
+.DS_Store

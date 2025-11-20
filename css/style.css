@@ -1,0 +1,45 @@
+/* Basic reset and layout */
+:root{--accent:#1f6feb;--muted:#666;--muted-2:#8a8a8a}
+*{box-sizing:border-box}
+body{font-family:Inter,Segoe UI,Arial,Helvetica,sans-serif;margin:0;color:#222;line-height:1.6;background:#fbfcff}
+.container{max-width:1100px;margin:0 auto;padding:1rem}
+
+/* Header */
+.site-header{background:linear-gradient(90deg, rgba(255,255,255,0.95), rgba(255,255,255,0.85));border-bottom:1px solid rgba(30,30,30,0.04);backdrop-filter: blur(4px)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:0.6rem 0}
+.logo a{text-decoration:none;color:var(--accent);font-weight:800;font-size:1.1rem}
+.nav{display:flex;gap:1rem;align-items:center}
+.nav a{text-decoration:none;color:var(--muted);padding:.35rem .5rem;border-radius:6px}
+.nav a:hover{background:rgba(31,111,235,0.08);color:var(--accent)}
+.menu-btn{display:none;background:none;border:0;font-size:1.4rem}
+
+/* Hero */
+.hero{padding:3rem 0 2rem;text-align:left;background:linear-gradient(180deg, rgba(31,111,235,0.04), transparent);border-radius:8px;margin:1rem 0;padding:2.4rem}
+.hero h2{margin:0 0 .4rem}
+.hero p{color:var(--muted-2)}
+.btn{display:inline-block;padding:.6rem 1rem;background:var(--accent);color:#fff;border-radius:8px;text-decoration:none;box-shadow:0 6px 18px rgba(31,111,235,0.08);transition:transform .12s ease,box-shadow .12s ease}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(31,111,235,0.12)}
+
+/* Grid */
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.2rem}
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.project{padding:1rem;border:1px solid rgba(30,30,30,0.05);border-radius:10px;background:#fff;transition:transform .15s ease,box-shadow .15s ease}
+.project:hover{transform:translateY(-6px);box-shadow:0 12px 30px rgba(10,20,50,0.06)}
+
+/* Contact form */
+.contact-form{max-width:640px;display:flex;flex-direction:column;gap:.6rem}
+.contact-form input,.contact-form textarea{padding:.7rem;border:1px solid rgba(30,30,30,0.07);border-radius:8px}
+.form-msg{color:green}
+
+/* Footer */
+.site-footer{border-top:1px solid rgba(30,30,30,0.04);padding:1.2rem 0;text-align:center;color:var(--muted)}
+
+/* Responsive */
+@media (max-width:820px){
+  .intro-grid{grid-template-columns:1fr}
+  .nav{display:none;flex-direction:column;background:#fff;position:absolute;right:1rem;top:64px;padding:1rem;border:1px solid rgba(30,30,30,0.06);border-radius:10px}
+  .nav.open{display:flex}
+  .menu-btn{display:block}
+}
+
+/* Small comments: modify colors and spacing to suit your taste */
